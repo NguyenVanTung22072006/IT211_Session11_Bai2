@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.it211_session11_bai2.It211Session11Bai2ApplicationTests" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-05-26T14:34:03.074Z" hostname="LAPTOP-QNTJDKQ3" time="2.132">
+  <properties/>
+  <testcase name="shouldThrowExceptionWhenProductNotFound()" classname="com.example.it211_session11_bai2.It211Session11Bai2ApplicationTests" time="2.07"/>
+  <testcase name="shouldAddStockSuccessfully()" classname="com.example.it211_session11_bai2.It211Session11Bai2ApplicationTests" time="0.012"/>
+  <testcase name="shouldCallSaveAfterUpdatingStock()" classname="com.example.it211_session11_bai2.It211Session11Bai2ApplicationTests" time="0.004"/>
+  <testcase name="shouldSubtractStockSuccessfully()" classname="com.example.it211_session11_bai2.It211Session11Bai2ApplicationTests" time="0.004"/>
+  <testcase name="shouldThrowExceptionWhenStockBecomesNegative()" classname="com.example.it211_session11_bai2.It211Session11Bai2ApplicationTests" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
